@@ -1,0 +1,26 @@
+# Local build outputs and release binaries
+*.apk
+*.aab
+*.apks
+/build/
+/.gradle/
+.idea/
+local.properties
+
+# Local signing data and environment configuration
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*signing*.properties
+.env*
+*.log
+
+# Screenshots and documentation used for internal acceptance
+/Abnahme/
+/release-assets/
+Thumbs.db
+.DS_Store
+
