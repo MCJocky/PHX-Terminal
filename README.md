@@ -8,7 +8,9 @@ Eine Android-Kiosk-App für stationäre Displays, Webterminals und Industriestat
 
 **Version 1.1 · Build 10 · Android 12+ · Deutsch / English**
 
-[Download PHX-Terminal.apk](https://github.com/MCJocky/PHX-Terminal/releases/download/v1.1/PHX-Terminal.apk) · [Releases](https://github.com/MCJocky/PHX-Terminal/releases) · [Installation and setup / Einrichtung](INSTALLATION.md) · [Release notes / Versionshinweise](RELEASE-NOTES.md) · [Support](SUPPORT.md)
+> **Download on hold / Download pausiert.** Version 1.1 is undergoing an Android installation review. / Die Android-Installation von Version 1.1 wird geprüft.
+
+[Releases](https://github.com/MCJocky/PHX-Terminal/releases) · [Installation and setup / Einrichtung](INSTALLATION.md) · [Release notes / Versionshinweise](RELEASE-NOTES.md) · [Support](SUPPORT.md)
 
 ## Features / Funktionen
 
